@@ -1,4 +1,4 @@
-These are Set's deployed addresses:
+These are Set's production, deployed addresses on MainNet:
 
 * `BTC ETH Equal Weight Set`: "0xc06aEc5191bE16b94FfC97B6Fc01393527367365"
 * `BTCDaiInitialCollateralSet`: "0x27748E808680731e890a70b9f7A8198CeEc29A98"
