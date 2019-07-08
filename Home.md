@@ -7,7 +7,7 @@
 
 ## Security
 
-### Independent Audit Reports
+### External Audit Reports
 
 * [Trail of Bits](https://www.setprotocol.com/pdf/trail_of_bits_set_protocol_report.pdf)
 * [ChainSecurity](https://www.setprotocol.com/pdf/chain_security_set_protocol_report.pdf)
