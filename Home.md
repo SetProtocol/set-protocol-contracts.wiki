@@ -19,3 +19,4 @@ To ascertain the security of our systems, we also work with ABDK Consulting and 
 All smart contracts are tested and have 100% branching code-coverage.
 
 ### Vulnerability Disclosure Policy
+TBD
