@@ -13,8 +13,7 @@ These are Set's production, deployed addresses on MainNet:
 * PlaceBidLibrary: `0x4689051F4246630deb7C1C4cfb2ffA25643D886C`
 * ProposeLibrary: `0xDD5825965A016D8bBbBDF4862A1Ac9D3Fb6d5382`
 * ProtocolViewer: `0x589d4b4d311EFaAc93f0032238BecD6f4D397b0f`
-* RebalanceAuctionModule: `0xA8a8957bc5bfBA5cCE0a575aD0baAFde6Ef1ddB8`
-* RebalanceAuctionModule-2: `0xe23FB31dD2edacEbF7d92720358bB92445F47fDB`
+* RebalanceAuctionModule: `0xe23FB31dD2edacEbF7d92720358bB92445F47fDB`
 * RebalancingLibrary: `0x3Ac81153Ae6a096eaEA0990fa0366914C425eF85`
 * RebalancingSetExchangeIssuanceModule: `0x4A4dFf5e12C2422261ebF0042eD57b02B5Bdc621`
 * RebalancingSetExchangeIssuanceModule-2: `0xd4240987D6F92B06c8B5068B1E4006A97c47392b`
