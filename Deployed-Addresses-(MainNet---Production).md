@@ -17,6 +17,7 @@ These are Set's production, deployed addresses on MainNet:
 * RebalanceAuctionModule-2: `0xe23FB31dD2edacEbF7d92720358bB92445F47fDB`
 * RebalancingLibrary: `0x3Ac81153Ae6a096eaEA0990fa0366914C425eF85`
 * RebalancingSetExchangeIssuanceModule: `0x4A4dFf5e12C2422261ebF0042eD57b02B5Bdc621`
+* RebalancingSetExchangeIssuanceModule-2: `0xd4240987D6F92B06c8B5068B1E4006A97c47392b`
 * RebalancingSetIssuanceModule: `0xcEDA8318522D348f1d1aca48B24629b8FbF09020`
 * RebalancingSetTokenFactory: `0x15518Cdd49d83471e9f85cdCFBD72c8e2a78dDE2`
 * SetTokenFactory: `0xE1Cd722575801fE92EEef2CA23396557F7E3B967`
@@ -42,10 +43,12 @@ These are Set's production, deployed addresses on MainNet:
 * BitEth7525CollateralSet: `0xDB6c9a1B2aCd12Cd30B81c41bFD7461Be8E7E716`
 * BitEth7525RebalancingSetToken: `0xA35Fc5019C4dc509394Bd4d74591a0bF8852c195`
 * ETH 20 SMA Crossover Set: `0x9ea463Ec4cE9E9E5bc9cFd0187C4Ac3a70DD951D`
+* ETH 50 SMA Crossover Set: `0xa360F2aF3F957906468c0FD7526391AeD08aE3DB`
 * ETH Min Volatility Set: `0xF1E5F03086e1c0Ce55E54cd8146BC9c28435346F`
 * ETHDaiInitialCollateralSet: `0x568C3F2D6B86f46E49Fc5E8eF4E7e3B391B54F73`
 * ETHDaiRebalancingManager: `0x8a0184052ffFeB451803e0ffacdd3620A723Eb69`
 * ETHDaiRebalancingSetToken: `0x8Ddc86DbA7ad728012eFc460b8A168Aba60B403B`
+* ETHFiftyDayMACOManager: `0x9D622389970120c38Fa491B6D1ca5328237889E5`
 * ETHHistoricalPriceFeed: `0x7956cE4fbA992987A11bd44ff0Ddb62504711Be8`
 * ETHLegacyMakerOracleAdapter: `0x68bf58D9c5ba7Ddae64d177670412cfE884A005b`
 * ETHLinearizedPriceDataSource: `0x95f1B5E2Bd13D94b9ea387641d8da50abe2D33BF`
