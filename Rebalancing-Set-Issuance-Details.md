@@ -13,3 +13,22 @@ baseSetIssuable = componentQuantity * baseSetNaturalUnit / unit
 
 rebalancingSetIssuable = baseSetIssuable * rebalancingSetNaturalUnit / unitShares
 ```
+
+### Issue a ETH 20 MACO Set Example
+Let's say you wanted to issue the 1 full unit of the 20 Day MACO Set. To calculate the underlying components required, you do the following:
+
+```
+// MACO Set is the instance of the rebalancing Set
+const macoSetQuantity = new BigNumber(10 ** 18);
+const macoSetUnitShares = await macoSet.unitShares.callAsync();
+const macoSetNaturalUnit = await macoSet.naturalUnit.callAsync();
+
+const requiredBaseSetQuantity = macoSetQuantity.mul(macoSetUnitShares).div(macoSetNaturalUnit);
+
+const baseSet = await macoSet.currentSet.callAsync();
+const baseSetNaturalUnit = await baseSet.naturalUnit.callAsync();
+const baseSetUnits = await baseSet.units.callAsync();
+
+// Calculate required amount of the component
+const requiredComponent = requiredBaseSetQuantity.mul(baseSetUnits[0]).div(baseSetNaturalUnit);
+```
