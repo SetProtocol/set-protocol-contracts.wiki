@@ -14,7 +14,7 @@ baseSetIssuable = componentQuantity * baseSetNaturalUnit / unit
 rebalancingSetIssuable = baseSetIssuable * rebalancingSetNaturalUnit / unitShares
 ```
 
-### Issue a ETH 20 MACO Set Example
+### Example: Issue a ETH 20 MACO Set
 Let's say you wanted to issue the 1 full unit of the 20 Day MACO Set. To calculate the underlying components required, you do the following:
 
 ```
