@@ -21,8 +21,18 @@
 
 ## ProfitPoolFactory
 
+### Design
+* LinkedList to track spread tokens
+* Stores balances of ProfitPools
+* Serves as source of approval and transfers
+
 ### State
-* 
+* oracle
+* tokenA
+* tokenB
+* spread -> address
+
+### State
 
 ## ProfitPool.sol is ERC20
 
