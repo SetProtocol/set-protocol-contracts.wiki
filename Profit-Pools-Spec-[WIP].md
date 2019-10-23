@@ -4,7 +4,7 @@
 * Initially, there can be a low variety of ProfitPool spreads for few markets (e.g. 1% and 0.5%)
 * However, there should be discovery of these markets. (Maybe only allow 20 basis point increments to limit queue size)
 * Should be cheap & easy to calculate / derive blended cost and single source of approvals for all pairs. Starting to think that the factory should own approvals all the state. 
-* Oracle -> Pair -> Spread
+* Oracle + Pair -> Spread (Usually oracles work only for a specific pair)
 
 # Properties
 * Use the price feed / oracle you trust (as long as ETH/token pair)
