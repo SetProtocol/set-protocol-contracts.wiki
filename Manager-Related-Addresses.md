@@ -1,5 +1,5 @@
 # Social Manager
-"SocialTradingManagerV2": "0x7A417F16A5b101e85EdB2743388e8aFD3696bE62"
+     "SocialTradingManagerV2": "0x7A417F16A5b101e85EdB2743388e8aFD3696bE62"
 
 # Social Allocators
     "ETHCDAISocialAllocator": "0xc1Af38e664fDd5B87794FE1FCD4a59DBcB257a33",
