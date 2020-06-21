@@ -16,3 +16,14 @@
     "WETHDAISocialAllocator": "0x9900d85F5533059D21D47645d90a535791cEED68",
     "WETHUSDCSocialAllocator": "0xb05b13Af4fABAb46447352Aea7C6AD54882E1261",
     "WETHWBTCSocialAllocator": "0xe42274F3E6E31e22F1BBB3E1e1E2e00D28c99fE1",
+
+# Fee Calculators
+    "BTC Performance Fee Calculator 2": "0xDD82B5a9E7c1402D1ce88Edd5819D1f98BdCF5eA",
+    "ETH Performance Fee Calculator 2": "0x20B00BE8612d4039d99e7F999349586B6F05aD8A",    
+    "USD Performance Fee Calculator 2": "0xC50e0cE0e28CFB5bEc60a41Ea5363e8B0e56a9c3",
+
+# Liquidator Addresses
+    "LinearAuctionLiquidator": "0x3A2F286AC96051489A544fB91b2E1E5eBBcEA34F",
+    "1PercentFVLinearAuctionLiquidator": "0x40c3AB8F6F47A7EEA30750c67302A133172f10DF",
+    "TWAPLiquidator": "0x67FE7fa1ca4261318e1a27eDAc8225239820D608",
+    
